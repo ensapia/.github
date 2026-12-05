@@ -4,6 +4,9 @@
 
 > 과제 공지를 붙여 넣으면, 다음에 AI에게 시킬 일까지 정리해 주는 대학생 프로젝트 진행 도우미
 
+**[🚀 라이브 데모 바로가기 — mongdol.10narae10.workers.dev](https://mongdol.10narae10.workers.dev)**
+
+[![데모](https://img.shields.io/badge/데모-LIVE-9FD8C0)](https://mongdol.10narae10.workers.dev)
 ![버전](https://img.shields.io/badge/버전-v0.1.0-B9A7E8)
 ![라이선스](https://img.shields.io/badge/라이선스-MIT-9FD8C0)
 ![ENSAPIA AI 해커톤](https://img.shields.io/badge/ENSAPIA_AI_해커톤-예선_진행중-F6C9A8)
