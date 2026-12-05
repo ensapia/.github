@@ -1,1 +1,1 @@
-![ENSAPIA mongdol banner](./mongdol_banner.png)
+![ENSAPIA mongdol banner](./1-mongdol_banner.png)
